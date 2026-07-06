@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive Instagram home page clone made with HTML, CSS and Bootstrap.">
+  <title>Instagram Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#feed">Skip to posts</a>
+
+  <aside class="sidebar" aria-label="Instagram navigation">
+    <a class="brand" href="#top" aria-label="Instagram home">Instagram</a>
+    <nav class="main-nav">
+      <a class="active" href="#top"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+      <a href="#search"><i class="bi bi-search"></i><span>Search</span></a>
+      <a href="#explore"><i class="bi bi-compass"></i><span>Explore</span></a>
+      <a href="#reels"><i class="bi bi-play-btn"></i><span>Reels</span></a>
+      <a href="#messages"><i class="bi bi-chat-dots"></i><span>Messages</span></a>
+      <a href="#notifications"><i class="bi bi-heart"></i><span>Notifications</span></a>
+      <a href="#create"><i class="bi bi-plus-square"></i><span>Create</span></a>
+      <a href="#profile"><img src="https://i.pravatar.cc/80?img=12" alt=""> <span>Profile</span></a>
+    </nav>
+    <div class="nav-bottom">
+      <a href="#threads"><i class="bi bi-threads"></i><span>Threads</span></a>
+      <a href="#more"><i class="bi bi-list"></i><span>More</span></a>
+    </div>
+  </aside>
+
+  <header class="mobile-header" id="top">
+    <a class="brand" href="#top">Instagram</a>
+    <div><a href="#notifications" aria-label="Notifications"><i class="bi bi-heart"></i></a><a href="#messages" aria-label="Messages"><i class="bi bi-chat-dots"></i></a></div>
+  </header>
+
+  <div class="page-layout">
+    <main class="feed" id="feed">
+      <section class="stories" aria-label="Stories">
+        <a class="story" href="#story-1"><span class="story-ring"><img src="https://i.pravatar.cc/120?img=47" alt="Your story"></span><span>Your story</span></a>
+        <a class="story" href="#story-2"><span class="story-ring"><img src="https://i.pravatar.cc/120?img=5" alt="Story by leomessi"></span><span>leomessi</span></a>
+        <a class="story" href="#story-3"><span class="story-ring"><img src="https://i.pravatar.cc/120?img=11" alt="Story by maxverstappen1"></span><span>maxverstappen1</span></a>
+        <a class="story" href="#story-4"><span class="story-ring"><img src="https://i.pravatar.cc/120?img=32" alt="Story by natgeo"></span><span>natgeo</span></a>
+        <a class="story" href="#story-5"><span class="story-ring"><img src="https://i.pravatar.cc/120?img=16" alt="Story by f1"></span><span>f1</span></a>
+        <a class="story" href="#story-6"><span class="story-ring"><img src="https://i.pravatar.cc/120?img=25" alt="Story by mercedesamgf1"></span><span>mercedesamgf1</span></a>
+      </section>
+
+      <article class="post">
+        <header class="post-header">
+          <a class="post-user" href="#senna"><img src="https://i.pravatar.cc/80?img=15" alt=""><span>motorsportcom</span><i class="bi bi-patch-check-fill" aria-label="Verified"></i></a>
+          <span class="post-time">• 2h</span><button type="button" aria-label="Post options"><i class="bi bi-three-dots"></i></button>
+        </header>
+        <img class="post-image" src="https://images.unsplash.com/photo-1541807360746-039080941306?auto=format&fit=crop&w=900&q=90" alt="Close-up of a racing driver wearing a helmet">
+        <div class="post-actions"><div><button aria-label="Like"><i class="bi bi-heart"></i></button><button aria-label="Comment"><i class="bi bi-chat"></i></button><button aria-label="Share"><i class="bi bi-send"></i></button></div><button aria-label="Save"><i class="bi bi-bookmark"></i></button></div>
+        <p class="likes">12,345 likes</p>
+        <p class="caption"><strong>motorsportcom</strong> A legendary helmet, a legendary story. 🏁</p>
+        <a class="comments-link" href="#comments-one">View all 247 comments</a>
+        <p class="comment"><strong>f1fans</strong> An icon forever! <span>❤️</span></p>
+        <form class="comment-form"><label class="visually-hidden" for="comment-one">Add a comment</label><input id="comment-one" type="text" placeholder="Add a comment…"><button type="submit">Post</button></form>
+      </article>
+
+      <article class="post">
+        <header class="post-header">
+          <a class="post-user" href="#bigbang"><img src="https://i.pravatar.cc/80?img=13" alt=""><span>thebigbangtheory</span><i class="bi bi-patch-check-fill" aria-label="Verified"></i></a>
+          <span class="post-time">• 5h</span><button type="button" aria-label="Post options"><i class="bi bi-three-dots"></i></button>
+        </header>
+        <div class="theory-art" role="img" aria-label="The String Theory poster inspired by The Big Bang Theory">
+          <p>THE</p><h2>STRING THEORY</h2><div class="atom"><i class="bi bi-atom"></i></div><span>BAZINGA!</span>
+        </div>
+        <div class="post-actions"><div><button aria-label="Like"><i class="bi bi-heart"></i></button><button aria-label="Comment"><i class="bi bi-chat"></i></button><button aria-label="Share"><i class="bi bi-send"></i></button></div><button aria-label="Save"><i class="bi bi-bookmark"></i></button></div>
+        <p class="likes">42,908 likes</p>
+        <p class="caption"><strong>thebigbangtheory</strong> Some equations are worth sharing. Who is your favorite character?</p>
+        <a class="comments-link" href="#comments-two">View all 831 comments</a>
+      </article>
+
+      <section class="suggested-mobile" aria-labelledby="suggested-heading">
+        <div class="suggestion-title"><h2 id="suggested-heading">Suggested for you</h2><a href="#all">See all</a></div>
+        <div class="suggestion-cards">
+          <article><img src="https://i.pravatar.cc/140?img=8" alt=""><strong>cristiano</strong><small>Popular</small><button>Follow</button></article>
+          <article><img src="https://i.pravatar.cc/140?img=20" alt=""><strong>championsleague</strong><small>Suggested for you</small><button>Follow</button></article>
+          <article><img src="https://i.pravatar.cc/140?img=33" alt=""><strong>natgeo</strong><small>Popular</small><button>Follow</button></article>
+        </div>
+      </section>
+
+      <article class="post">
+        <header class="post-header">
+          <a class="post-user" href="#wildlife"><img src="https://i.pravatar.cc/80?img=33" alt=""><span>wildlife</span><i class="bi bi-patch-check-fill" aria-label="Verified"></i></a>
+          <span class="post-time">• 1d</span><button type="button" aria-label="Post options"><i class="bi bi-three-dots"></i></button>
+        </header>
+        <img class="post-image post-image-tall" src="https://images.unsplash.com/photo-1611689342806-0863700ce1e4?auto=format&fit=crop&w=900&q=90" alt="A large eagle flying above the landscape">
+        <div class="post-actions"><div><button aria-label="Like"><i class="bi bi-heart"></i></button><button aria-label="Comment"><i class="bi bi-chat"></i></button><button aria-label="Share"><i class="bi bi-send"></i></button></div><button aria-label="Save"><i class="bi bi-bookmark"></i></button></div>
+        <p class="likes">76,512 likes</p>
+        <p class="caption"><strong>wildlife</strong> Freedom looks a lot like this. 🦅</p>
+        <a class="comments-link" href="#comments-three">View all 516 comments</a>
+      </article>
+    </main>
+
+    <aside class="recommendations" aria-label="Account suggestions">
+      <div class="current-user"><img src="https://i.pravatar.cc/100?img=12" alt=""><div><strong>jaya_</strong><span>Jaya</span></div><a href="#switch">Switch</a></div>
+      <div class="suggestion-title"><h2>Suggested for you</h2><a href="#all">See All</a></div>
+      <div class="suggestion"><img src="https://i.pravatar.cc/80?img=21" alt=""><div><strong>mia_7</strong><span>Followed by jules + 3 more</span></div><a href="#follow-mia">Follow</a></div>
+      <div class="suggestion"><img src="https://i.pravatar.cc/80?img=14" alt=""><div><strong>football.daily</strong><span>New to Instagram</span></div><a href="#follow-football">Follow</a></div>
+      <div class="suggestion"><img src="https://i.pravatar.cc/80?img=29" alt=""><div><strong>lewis44</strong><span>Followed by f1</span></div><a href="#follow-lewis">Follow</a></div>
+      <div class="suggestion"><img src="https://i.pravatar.cc/80?img=43" alt=""><div><strong>travelwithme</strong><span>Suggested for you</span></div><a href="#follow-travel">Follow</a></div>
+      <div class="suggestion"><img src="https://i.pravatar.cc/80?img=9" alt=""><div><strong>artdaily</strong><span>Followed by mia_7</span></div><a href="#follow-art">Follow</a></div>
+      <footer class="side-footer"><nav><a href="#about">About</a> · <a href="#help">Help</a> · <a href="#press">Press</a> · <a href="#api">API</a> · <a href="#jobs">Jobs</a> · <a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></nav><p>© 2026 INSTAGRAM FROM META</p></footer>
+    </aside>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a class="active" href="#top" aria-label="Home"><i class="bi bi-house-door-fill"></i></a><a href="#explore" aria-label="Explore"><i class="bi bi-compass"></i></a><a href="#create" aria-label="Create"><i class="bi bi-plus-square"></i></a><a href="#reels" aria-label="Reels"><i class="bi bi-play-btn"></i></a><a href="#profile" aria-label="Profile"><img src="https://i.pravatar.cc/60?img=12" alt=""></a>
+  </nav>
+</body>
+</html>
